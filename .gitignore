@@ -65,10 +65,13 @@ web_modules/
 # Yarn Integrity file
 .yarn-integrity
 
-# dotenv environment variable files
-.env
-.env.*
-!.env.example
+# dotenv environment variable files 
+
+# Needed: thats why commented .env
+
+# .env
+# .env.*
+# !.env.example
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache
